@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Arya Constructionprovides expert civil contracting, waterproofing, and construction services in lonavala and kusgoan. Contact Ajay Kadu today.">
 <title>Arya Construction | Best Contructor & Civil Contractor in Lonavala</title>
 <meta name="google-site-verification" content="eHBDHxkYEPf_gpl_1C0Wha0H8qgClyhb7kGN1zt8QtI" />
@@ -672,6 +673,174 @@
     .hero-copy{ padding-left:6vw; padding-right:6vw; }
     .scene-wrap{ right:-10vw; opacity:.35; }
   }
+
+/* RESPONSIVE LAYOUT FIX */
+
+@media (max-width: 960px) {
+  section {
+    padding: 85px 5vw;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about,
+  .location {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .scene-wrap {
+    width: 65vw;
+    height: 65vh;
+    opacity: 0.35;
+  }
+
+  .hero-copy {
+    max-width: 580px;
+  }
+}
+
+@media (max-width: 720px) {
+  nav {
+    padding: 16px 5vw;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 110px 6vw 85px;
+    align-items: flex-start;
+}
+
+  .hero-copy {
+    padding: 0;
+    width: 100%;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(38px, 9vw, 54px);
+  }
+
+  .hero-copy p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .scene-wrap {
+    width: 100vw;
+    height: 50svh;
+    right: -35vw;
+    bottom: 0;
+    opacity: 0.18;
+  }
+
+  section {
+    padding: 75px 6vw;
+  }
+
+  .section-head {
+    margin-bottom: 38px;
+  }
+
+  .section-head h2 {
+    font-size: clamp(28px, 7vw, 38px);
+  }
+
+  .section-head p {
+    font-size: 14px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: 30px 24px;
+  }
+
+  .stat {
+    padding: 25px 18px;
+  }
+
+  .stat .num {
+    font-size: 34px;
+  }
+
+  .location-details .addr {
+    font-size: 22px;
+  }
+
+  .info-row {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .info-row .v {
+    overflow-wrap: anywhere;
+    text-align: right;
+  }
+
+  .map-box {
+    min-height: 250px;
+  }
+
+  .contact {
+    padding: 90px 6vw;
+  }
+
+  .contact h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 400px) {
+  .logo-text {
+    font-size: 14px;
+  }
+
+  .logo-glyph {
+    width: 29px;
+    height: 29px;
+  }
+
+  .hero-copy h1 {
+    font-size: 37px;
+  }
+
+  .hero-cta {
+    gap: 12px;
+  }
+
+  .btn {
+    padding: 13px 19px;
+    font-size: 12px;
+  }
+
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .stat .num {
+    font-size: 29px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
 </style>
 </head>
 <body>
